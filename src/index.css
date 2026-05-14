@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Playfair+Display:ital,wght@1,700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --font-display: "Playfair Display", serif;
+  
+  --color-bg: #0F1115;
+  --color-surface: #1A1D23;
+  --color-border: #2D333B;
+  --color-accent: #3B82F6;
+  --color-accent-dim: rgba(59, 130, 246, 0.1);
+  --color-ink: #E6EDF3;
+  --color-ink-dim: #8B949E;
+  
+  --color-verdict-true: #238636;
+  --color-verdict-false: #DA3633;
+  --color-verdict-mixed: #D29922;
+}
+
+@layer base {
+  body {
+    @apply bg-bg text-ink font-sans selection:bg-accent selection:text-white;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  @apply bg-bg;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-border rounded-full hover:bg-ink-dim/30 transition-colors;
+}
+
+.brutal-border {
+  @apply border border-border;
+}
+
+.glass-panel {
+  @apply bg-surface/50 backdrop-blur-md border border-border shadow-xl;
+}

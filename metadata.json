@@ -1,0 +1,6 @@
+{
+  "name": "Veritas AI: YouTube Fact Checker",
+  "description": "AI-powered truth engine that analyzes YouTube videos and cross-references claims with factual sources using Google Search grounding.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
